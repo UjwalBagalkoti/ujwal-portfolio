@@ -12,13 +12,13 @@ export const experience: ExperienceItem[] = [
     org: "Global Quest Technologies",
     period: "Feb – May 2026",
     summary:
-      "Worked on Python application development and debugging, wrote and executed tests, and collaborated with the team to deliver features while maintaining code quality and reliability.",
+      "Built Ultron, an AI-powered web assistant using Python, Flask, and the Google Gemini API, including backend REST endpoints, the web interface, and API error handling.",
   },
   {
     role: "Full Stack Development Intern",
     org: "Athreya Technologies",
     period: "Feb – Jun 2023",
     summary:
-      "Completed a 640-hour internship focused on building web-application features, integrating REST APIs, and supporting debugging, testing, and Git-based deployment workflows.",
+      "Built a Virtual Classroom web application with HTML, CSS, JavaScript, and React.js, developing responsive reusable components and integrating them with backend APIs and a database (640 hours).",
   },
 ];
