@@ -32,10 +32,11 @@ The portfolio is built with **Next.js, React, TypeScript, and Tailwind CSS**. It
 
 ## Featured Projects
 
-These are the six projects currently showcased in the portfolio.
+These are the seven projects currently showcased in the portfolio.
 
 | Project | Overview | Built with | Live Demo | GitHub |
 | --- | --- | --- | --- | --- |
+| **Order & Payment Processing Service** | Places and pays for orders safely under concurrency, without overselling or double charges. | Java 17, Spring Boot, PostgreSQL, Redis, Kafka, Docker | [Live Demo](https://order-payment-service-rho.vercel.app) | [GitHub](https://github.com/UjwalBagalkoti/order-payment-service) |
 | **AI Time-Travel Debugger** | Records AI-agent executions so individual steps can be inspected, state can be rewound, and execution paths can be forked and replayed. | Next.js, React Flow, FastAPI, PostgreSQL, Python SDK | [Live Demo](https://ai-time-travel-debugger-9gct.vercel.app) | [GitHub](https://github.com/UjwalBagalkoti/ai-time-travel-debugger) |
 | **UPI Fraud Detection** | Evaluates UPI transactions and returns an Allow / Review / Block decision with human-readable reasons. | Flask, scikit-learn, SQLAlchemy, React, PostgreSQL | [Live Demo](https://upi-fraud-detection-frontend.onrender.com/) | [GitHub](https://github.com/UjwalBagalkoti/upi-fraud-detection) |
 | **Fake Face Detection System** | Analyses image and video inputs using spatial, frequency-domain, and temporal evidence to identify manipulated media. | Python, PyTorch, EfficientNet, FastAPI | [Live Demo](https://fake-face-detection-system.onrender.com/) | [GitHub](https://github.com/UjwalBagalkoti/Fake-Face-Detection-System) |
@@ -48,10 +49,10 @@ These are the six projects currently showcased in the portfolio.
 | Area | Technologies |
 | --- | --- |
 | **Languages** | Python, Java, JavaScript, TypeScript, SQL |
-| **Frontend** | React.js, Next.js, Angular, Redux, Tailwind CSS, HTML5, CSS3 |
-| **Backend & APIs** | Flask, FastAPI, Node.js, Express.js, REST API design, Redis |
+| **Frontend** | React.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3 |
+| **Backend & APIs** | Spring Boot, Flask, FastAPI, Node.js, Express.js, REST API design, Redis |
 | **Databases** | PostgreSQL, MySQL |
-| **AI / ML** | OpenAI API, Gemini API, machine learning, CNNs, GANs, computer vision, NLP, Pandas, NumPy |
+| **AI / ML** | OpenAI API, Gemini API, machine learning, computer vision, NLP, Pandas, NumPy |
 | **Core concepts** | OOP, data structures & algorithms, SDLC, debugging, software testing |
 | **Tools** | Git, GitHub, VS Code, Vercel |
 

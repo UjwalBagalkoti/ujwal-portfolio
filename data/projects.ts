@@ -9,6 +9,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "Order & Payment Processing Service",
+    category: "Full-Stack",
+    description:
+      "A Spring Boot backend for placing and paying for orders safely under concurrency, using optimistic locking to prevent overselling and idempotency keys to prevent double charges, with JWT auth, Redis caching and Kafka order events.",
+    stack: ["Java 17", "Spring Boot", "PostgreSQL", "Redis", "Kafka", "Docker"],
+    live: "https://order-payment-service-rho.vercel.app",
+    repo: "https://github.com/UjwalBagalkoti/order-payment-service",
+  },
+  {
     name: "AI Time-Travel Debugger",
     category: "AI/ML",
     description:
