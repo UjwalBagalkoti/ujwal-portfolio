@@ -5,7 +5,7 @@ export const skillGroups: { label: string; items: string[] }[] = [
   },
   {
     label: "Back end & APIs",
-    items: ["Flask", "FastAPI", "Node.js", "Express.js", "REST API design", "Redis"],
+    items: ["Spring Boot", "Flask", "FastAPI", "Node.js", "Express.js", "REST API design", "Redis"],
   },
   {
     label: "Databases",
@@ -13,11 +13,11 @@ export const skillGroups: { label: string; items: string[] }[] = [
   },
   {
     label: "AI / ML",
-    items: ["OpenAI API", "Gemini API", "Prompt engineering", "Machine learning", "CNN", "GAN", "Computer vision", "NLP", "Pandas", "NumPy"],
+    items: ["OpenAI API", "Gemini API", "Prompt engineering", "Machine learning", "Computer vision", "NLP", "Pandas", "NumPy"],
   },
   {
     label: "Front end",
-    items: ["React.js", "Next.js", "Angular", "Redux", "Tailwind CSS", "HTML5", "CSS3"],
+    items: ["React.js", "Next.js", "Redux", "Tailwind CSS", "HTML5", "CSS3"],
   },
   {
     label: "Core concepts",
